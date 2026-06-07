@@ -1,0 +1,25 @@
+/* TV-specific styles: larger UI, focusable targets */
+body{font-size:20px}
+.hero{padding:80px 0}
+.hero-text h1{font-size:3.2rem}
+.hero-text p{font-size:1.2rem}
+.hero-image img{border-radius:16px}
+
+.tiles-grid{gap:28px}
+.tile{min-height:220px;display:flex;align-items:center;justify-content:center;font-size:1.6rem;border-radius:16px;padding:30px}
+
+/* Focus for TV: large ring and subtle scale */
+.tv-focusable:focus{outline:0;box-shadow:0 24px 60px rgba(0,0,0,0.6), 0 0 0 8px rgba(29,211,167,0.08) inset;transform:translateY(-8px) scale(1.03)}
+.tv-focusable:focus::after{opacity:1}
+
+/* Make buttons and tiles easier to see on big screen */
+.btn-contact{padding:14px 28px;font-size:1.05rem}
+.tile{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border:1px solid rgba(255,255,255,0.03)}
+
+/* Ensure focusable elements are large enough for remote */
+.tv-focusable{border-radius:12px}
+
+@media (min-width:1920px){
+  .container{max-width:1600px}
+  .tiles-grid{grid-template-columns:repeat(3,1fr)}
+}

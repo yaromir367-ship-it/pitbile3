@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pit Bikes — UI Showcase</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo"></div>
+      <nav class="nav">
+        <a href="contact.html" target="_blank" rel="noopener" class="btn btn-contact">Связаться</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <!-- Заголовок удалён по просьбе пользователя -->
+          <p>Короткие, лёгкие и готовые к приключениям: подборка пит‑байков, запчастей и сервисных услуг.</p>
+          <div class="hero-cta">
+            <a href="#services" class="btn primary">Каталог услуг</a>
+            <a href="contact.html" target="_blank" rel="noopener" class="btn ghost btn-contact">Связаться</a>
+          </div>
+        </div>
+        <div class="hero-image" aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=60" alt="Pit bike"/>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section container">
+      <h2 class="section-title">Наши предложения</h2>
+      <div class="cards-grid" id="cardsGrid">
+        <article class="card" data-title="Pit Bike X" data-image="https://via.placeholder.com/800x450.png?text=Pit+Bike+X" data-description="Лёгкий пит-байк для городских и полевых трасс. Идеально подходит для новичков и райдеров, ищущих манёвренную технику." data-details="Двигатель: 125 cc; Вес: 52 кг; Топ-скорость: 75 км/ч; Топливный бак: 4.5 л">
+          <div class="card-header">
+            <span class="card-icon">🏍️</span>
+            <span class="card-title">Pit Bike X</span>
+          </div>
+          <div class="card-body">
+            <p class="card-text">Манёвренный эндуро-питбайк с надёжным 125cc двигателем.</p>
+            <img class="card-image" src="https://via.placeholder.com/600x360.png?text=Pit+Bike+X" alt="Pit Bike X">
+          </div>
+          <div class="card-footer">
+            <span class="card-detail"><span class="detail-icon">🔧</span> Детали</span>
+          </div>
+        </article>
+        <article class="card" data-title="Trail Rider" data-image="https://via.placeholder.com/800x450.png?text=Trail+Rider" data-description="Компактный питбайк для лёгких трюков и городской езды. Быстрое управление и устойчивость на неровностях." data-details="Двигатель: 110 cc; Вес: 48 кг; Топ-скорость: 68 км/ч; Рама: хром-ванадий">
+          <div class="card-header">
+            <span class="card-icon">🏍️</span>
+            <span class="card-title">Trail Rider</span>
+          </div>
+          <div class="card-body">
+            <p class="card-text">Идеальный выбор для коротких трюков и городского стиля.</p>
+            <img class="card-image" src="https://via.placeholder.com/600x360.png?text=Trail+Rider" alt="Trail Rider">
+          </div>
+          <div class="card-footer">
+            <span class="card-detail"><span class="detail-icon">🔧</span> Детали</span>
+          </div>
+        </article>
+        <article class="card" data-title="Cross Master" data-image="https://via.placeholder.com/800x450.png?text=Cross+Master" data-description="Питбайк с усиленной подвеской для бездорожья и долгих приключений. Готов к сложным трассам." data-details="Двигатель: 150 cc; Вес: 57 кг; Ход подвески: 220 мм; Колёса: 17/14">
+          <div class="card-header">
+            <span class="card-icon">🏍️</span>
+            <span class="card-title">Cross Master</span>
+          </div>
+          <div class="card-body">
+            <p class="card-text">Усиленная подвеска и широкий клиренс для сложных трасс.</p>
+            <img class="card-image" src="https://via.placeholder.com/600x360.png?text=Cross+Master" alt="Cross Master">
+          </div>
+          <div class="card-footer">
+            <span class="card-detail"><span class="detail-icon">🔧</span> Детали</span>
+          </div>
+        </article>
+        <article class="card" data-title="Mini Racer" data-image="https://via.placeholder.com/800x450.png?text=Mini+Racer" data-description="Небольшой, но мощный питбайк для первых соревнований и обучения. Лёгкий старт и компактные габариты." data-details="Двигатель: 90 cc; Вес: 42 кг; Топ-скорость: 60 км/ч; Тормоза: барабанные">
+          <div class="card-header">
+            <span class="card-icon">🏍️</span>
+            <span class="card-title">Mini Racer</span>
+          </div>
+          <div class="card-body">
+            <p class="card-text">Компактный байк для обучения и городских манёвров.</p>
+            <img class="card-image" src="https://via.placeholder.com/600x360.png?text=Mini+Racer" alt="Mini Racer">
+          </div>
+          <div class="card-footer">
+            <span class="card-detail"><span class="detail-icon">🔧</span> Детали</span>
+          </div>
+        </article>
+        <article class="card" data-title="Pro Enduro" data-image="https://via.placeholder.com/800x450.png?text=Pro+Enduro" data-description="Спортивный питбайк для серьёзных райдеров. Отличный баланс мощности и контроля в любых условиях." data-details="Двигатель: 140 cc; Вес: 55 кг; Подвеска: WP; Рама: усиленная">
+          <div class="card-header">
+            <span class="card-icon">🏍️</span>
+            <span class="card-title">Pro Enduro</span>
+          </div>
+          <div class="card-body">
+            <p class="card-text">Для тех, кто любит скорость, точность и спортивный стиль.</p>
+            <img class="card-image" src="https://via.placeholder.com/600x360.png?text=Pro+Enduro" alt="Pro Enduro">
+          </div>
+          <div class="card-footer">
+            <span class="card-detail"><span class="detail-icon">🔧</span> Детали</span>
+          </div>
+        </article>
+        <article class="card" data-title="Street Hunter" data-image="https://via.placeholder.com/800x450.png?text=Street+Hunter" data-description="Питбайк с городским дизайном для свободных поездок и стильных выходов. Комфорт и устойчивость в одной машине." data-details="Двигатель: 125 cc; Вес: 50 кг; Сиденье: мягкое; Поворотники: LED">
+          <div class="card-header">
+            <span class="card-icon">🏍️</span>
+            <span class="card-title">Street Hunter</span>
+          </div>
+          <div class="card-body">
+            <p class="card-text">Стильный городской байк для уверенной езды и яркого образа.</p>
+            <img class="card-image" src="https://via.placeholder.com/600x360.png?text=Street+Hunter" alt="Street Hunter">
+          </div>
+          <div class="card-footer">
+            <span class="card-detail"><span class="detail-icon">🔧</span> Детали</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <div class="modal" id="cardModal" aria-hidden="true">
+      <div class="modal-overlay" id="modalOverlay"></div>
+      <div class="modal-window" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button class="modal-close" id="modalClose" aria-label="Закрыть">✕</button>
+        <div class="modal-image-wrapper">
+          <img id="modalImage" src="https://via.placeholder.com/800x450.png?text=Pit+Bike" alt="">
+        </div>
+        <div class="modal-content">
+          <h2 id="modalTitle">Название</h2>
+          <p id="modalDescription">Подробное описание карточки появится здесь.</p>
+          <div class="modal-details" id="modalDetails">Характеристики</div>
+        </div>
+      </div>
+    </div>
+*** End Patch
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <small>Алматы • Казахстан</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
